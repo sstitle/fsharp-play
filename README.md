@@ -1,10 +1,10 @@
-# Project Name
+# fsharp-play
 
 A Nix-based development environment with 'mask' task runner.
 
 <!-- mdformat-toc start --slug=github --no-anchors --maxlevel=6 --minlevel=1 -->
 
-- [Project Name](#project-name)
+- [fsharp-play](#fsharp-play)
   - [Getting Started](#getting-started)
     - [Prerequisites](#prerequisites)
     - [Quick Start](#quick-start)
